@@ -1,0 +1,84 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Liên Hệ - 🌸 Thế Giới Hoa Đẹp 🌸 </title>
+<link rel="stylesheet" href="styles/style.css"/>
+</head>
+<body>
+ <div class="khung-chinh">
+        <h2>🌸 Thế Giới Hoa Đẹp 🌸</h2>
+
+        <!-- MENU — ĐƯỜNG LINK CHÍNH XÁC -->
+        <nav class="menu-chinh">
+            <a href="index.html" class="nut-menu">Trang Chủ</a>
+            <a href="danh-sach-hoa.html" class="nut-menu">Danh Sách Hoa</a>
+            <a href="gioi-thieu.html" class="nut-menu">Giới Thiệu</a>
+            <a href="lien-he.html" class="nut-menu hien-hanh">Liên Hệ</a>
+        </nav>
+
+        <div class="khung-phan">
+            <h2>Đăng Ký Nhận Thông Tin Về Hoa</h2>
+            <form>
+                <label class="chu-de">Họ và Tên:</label>
+                <input type="text" name="hoten" required>
+
+                <label class="chu-de">Email:</label>
+                <input type="email" name="email" required>
+
+                <label class="chu-de">Loại hoa bạn yêu thích:</label>
+                <select name="loaihoa">
+                    <option>Hoa Hồng</option>
+                    <option>Hoa Cúc</option>
+                    <option>Hoa Ly</option>
+                    <option>Hoa Hướng Dương</option>
+                    <option>Loại khác</option>
+                </select>
+
+                <label class="chu-de">Chọn mục bạn quan tâm:</label>
+                <div class="dong-chon">
+                    <input type="checkbox" id="cham-soc" name="sothich">
+                    <label for="cham-soc">Cách chăm sóc hoa</label>
+                </div>
+                <div class="dong-chon">
+                    <input type="checkbox" id="y-nghia" name="sothich">
+                    <label for="y-nghia">Ý nghĩa các loại hoa</label>
+                </div>
+                <div class="dong-chon">
+                    <input type="checkbox" id="mua-hoa" name="sothich">
+                    <label for="mua-hoa">Địa điểm mua hoa đẹp</label>
+                </div>
+
+                <label class="chu-de">Giới tính:</label>
+                <div class="dong-chon">
+                    <input type="radio" id="nam" name="gioitinh">
+                    <label for="nam">Nam</label>
+                </div>
+                <div class="dong-chon">
+                    <input type="radio" id="nu" name="gioitinh">
+                    <label for="nu">Nữ</label>
+                </div>
+                <div class="dong-chon">
+                    <input type="radio" id="khac" name="gioitinh">
+                    <label for="khac">Khác</label>
+                </div>
+
+                <label class="chu-de">Nội dung góp ý:</label>
+                <textarea rows="4" placeholder="Viết nội dung tại đây..."></textarea>
+
+                <label class="chu-de">Mật khẩu đăng nhập:</label>
+                <input type="password" required>
+
+                <div class="nut-hanh-dong">
+                    <button type="submit">Gửi Thông Tin</button>
+                    <button type="reset">Làm Mới</button>
+                </div>
+            </form>
+        </div>
+
+        <footer>
+            &copy; 2026 Thế Giới Hoa Đẹp | Thiết kế bởi [Tên của bạn]
+        </footer>
+    </div>
+</body>
+</html>

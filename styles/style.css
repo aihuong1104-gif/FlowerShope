@@ -1,0 +1,232 @@
+/* CSS Document */
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* === KHUNG CHUNG === */
+.khung-chinh {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 3px solid #f48fb1;
+    border-radius: 12px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+/* === BANNER TRANG CHỦ === */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    background-image: url('images/ban-hoa.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-ten {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 25px 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.banner-ten h1 {
+    color: #c2185b;
+    margin: 0;
+    font-size: 32px;
+}
+
+.banner-ten p {
+    color: #666;
+    margin: 10px 0 0;
+    font-style: italic;
+}
+
+/* === MENU === */
+.menu-chinh {
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #fce4ec;
+    padding-bottom: 20px;
+}
+
+.nut-menu {
+    display: inline-block;
+    width: 150px;
+    padding: 10px 0;
+    margin: 0 5px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    color: #880e4f;
+    border: 2px solid #f48fb1;
+    border-radius: 6px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.nut-menu:hover,
+.nut-menu.hien-hanh {
+    background-color: #fce4ec;
+    border-color: #e91e63;
+    color: #ad1457;
+    box-shadow: 0 3px 8px rgba(194, 24, 91, 0.15);
+}
+
+/* === KHUNG NỘI DUNG === */
+.khung-phan {
+    border: 1px solid #f8bbd0;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+    background-color: #fff9fb;
+}
+
+h2 {
+    text-align: center;
+    color: #c2185b;
+    margin-top: 0;
+}
+
+p {
+    text-align: center;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* === ẢNH === */
+.bo-anh {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.bo-anh img {
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    margin: 0 8px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.bo-anh img:hover {
+    transform: scale(1.05);
+}
+
+/* === BẢNG === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #f48fb1;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #f48fb1;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fce4ec;
+}
+
+/* === FORM — CHỈNH CĂN ĐỀU Ô CHỌN === */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+form label.chu-de {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* === DÒNG CHỌN — CĂN ĐỀU === */
+.dong-chon {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+    padding-left: 5px;
+}
+
+.dong-chon input[type="checkbox"],
+.dong-chon input[type="radio"] {
+    margin: 0 10px 0 0;
+    transform: scale(1.1);
+    flex-shrink: 0; /* Không bị co giãn */
+}
+
+.dong-chon label {
+    margin: 0;
+    color: #444;
+    cursor: pointer;
+}
+
+/* === Ô NHẬP LIỆU === */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 10px;
+    border: 1px solid #f48fb1;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+/* === NÚT BẤM === */
+.nut-hanh-dong {
+    margin-top: 25px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 25px;
+    margin: 0 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button[type="submit"] {
+    background-color: #e91e63;
+    color: white;
+}
+
+button[type="reset"] {
+    background-color: #fce4ec;
+    color: #ad1457;
+}
+
+/* === CHÂN TRANG === */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px solid #fce4ec;
+    color: #888;
+    font-size: 14px;
+}
